@@ -1,5 +1,5 @@
 # Final velocity of an object dropped from a given height: v = sqrt(2 * g * h)
-gravity = 9.81
+gravity = 1.62
 height = 20
 import math
 velocity = math.sqrt(2 * gravity * height)
